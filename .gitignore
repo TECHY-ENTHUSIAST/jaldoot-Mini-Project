@@ -1,0 +1,15 @@
+# Credentials & secrets
+telegram credentials- jaldoot.txt
+
+# Office / OS temporary files
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arduino / build artifacts
+*.elf
+*.bin
+*.map
+build/
